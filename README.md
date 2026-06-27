@@ -1,59 +1,70 @@
-# GifsApp
+# 🎬 GIFStudio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.14.
+¡Bienvenido a **GIFStudio**! Una aplicación web moderna, rápida y atractiva construida con **Angular** y **Tailwind CSS** para buscar, explorar y guardar el historial de tus GIFs favoritos consumiendo la API oficial de **Giphy**.
 
-## Development server
+El diseño ha sido refactorizado por completo para lucir como una plataforma tipo SaaS en modo oscuro elegante, implementando un layout dinámico y transiciones suaves.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🎨 Características Principales
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Tema Dark SaaS Elegante**: Interfaz construida con la paleta de colores `slate` (`bg-slate-900` para fondos y `bg-slate-950` para el sidebar) que reduce la fatiga visual.
+- **Diseño Masonry Puro (CSS)**: Las imágenes se distribuyen de forma orgánica utilizando columnas dinámicas de Tailwind CSS (`columns-2` a `columns-5`), optimizando el espacio sin estructuras de filas rígidas.
+- **Buscador Inteligente**: Barra de búsqueda centralizada con efectos interactivos (`focus:ring-indigo-500`) y acceso directo.
+- **Historial Persistente**: Tus búsquedas recientes se guardan de forma automática en el menú lateral para que puedas volver a ellas con un solo clic.
+- **Efectos Visuales Premium**: Hover interactivo con zoom suave en los GIFs y overlays degradados con los títulos originales.
+- **Desplazamiento Infinito**: Carga de GIFs trending optimizada que se activa dinámicamente al hacer scroll.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🛠️ Stack Tecnológico
 
-```bash
-ng generate component component-name
-```
+- **Framework**: [Angular](https://angular.dev/) (Componentes Standalone)
+- **Estilos**: [Tailwind CSS](https://tailwindcss.com/) (Sin dependencias externas)
+- **API**: [Giphy API](https://developers.giphy.com/)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 🚀 Empezar a utilizarlo
 
-## Building
+Sigue estos sencillos pasos para levantar el entorno de desarrollo local.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### 1. Clonar el repositorio
 
 ```bash
-ng test
+git clone <url-del-repositorio>
+cd gifs-app
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### 2. Instalar dependencias
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### 3. Configurar variables de entorno
 
-## Additional Resources
+Asegúrate de configurar tus credenciales de Giphy en `src/environments/environment.development.ts`:
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```typescript
+export const environment = {
+  production: false,
+  giphyApiKey: 'TU_API_KEY_DE_GIPHY',
+  giphyApiUrl: 'https://api.giphy.com/v1',
+};
+```
+
+### 4. Ejecutar el servidor de desarrollo
+
+```bash
+npm run dev # o ng serve
+```
+
+Navega a `http://localhost:4200/` en tu navegador. ¡La aplicación se actualizará automáticamente si realizas cambios!
+
+---
+
+## 💻 Comandos Útiles
+
+- **Levantar Servidor**: `npm run dev`
+- **Generar build de producción**: `npm run build`
