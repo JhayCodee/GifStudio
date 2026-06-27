@@ -1,5 +1,5 @@
-<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-  @for (item of gifs(); track item) {
-    <gif-list-item [imageUrls]="item.url" />
+<div class="columns-2 md:columns-3 lg:columns-4 xl:columns-5 gap-4">
+  @for (item of gifs(); track item.id) {
+    <gif-list-item [imageUrls]="item.url" [title]="item.title" class="break-inside-avoid" />
   }
 </div>

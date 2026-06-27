@@ -7,4 +7,5 @@ import { Component, input } from '@angular/core';
 })
 export class GifListItemComponent {
   imageUrls = input.required<string>();
+  title = input<string>('');
 }
