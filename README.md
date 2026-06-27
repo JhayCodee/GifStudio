@@ -1,5 +1,7 @@
 # 🎬 GIFStudio
 
+[![Desplegado en Netlify](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://gifstudiojhay.netlify.app/dashboard/trending)
+
 ¡Bienvenido a **GIFStudio**! Una aplicación web moderna, rápida y atractiva construida con **Angular** y **Tailwind CSS** para buscar, explorar y guardar el historial de tus GIFs favoritos consumiendo la API oficial de **Giphy**.
 
 El diseño ha sido refactorizado por completo para lucir como una plataforma tipo SaaS en modo oscuro elegante, implementando un layout dinámico y transiciones suaves.
